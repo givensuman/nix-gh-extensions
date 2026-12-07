@@ -8,38 +8,38 @@
 {
   gh-package = {
     pname = "gh-package";
-    version = "04447b1f8304cdfc09528f9602bdb365a1aa52cc";
+    version = "07241890589d2f2f997b92b88ce0e6abae1f5da0";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "gh-package";
-      rev = "04447b1f8304cdfc09528f9602bdb365a1aa52cc";
+      rev = "07241890589d2f2f997b92b88ce0e6abae1f5da0";
       fetchSubmodules = false;
-      sha256 = "sha256-YaTcePjM03KghBy4CCeFIoJ9aPj9LBTb9nRACDKMq+Q=";
+      sha256 = "sha256-rY4wRpLKmOqCiGxb1KqM5xZAStIZerxEykq5MBb6UFg=";
     };
-    date = "2026-11-30";
+    date = "2026-12-04";
   };
   gh-readme = {
     pname = "gh-readme";
-    version = "44944f6d52adbe0c94b6c3d9d83332e06636a99f";
+    version = "2ee3bc9224b98750e7054ded74c199f078d14770";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "gh-readme";
-      rev = "44944f6d52adbe0c94b6c3d9d83332e06636a99f";
+      rev = "2ee3bc9224b98750e7054ded74c199f078d14770";
       fetchSubmodules = false;
-      sha256 = "sha256-nCfTU/qsEphBqDCiT08ewQQrlwPuEToyShQbTIctfCQ=";
+      sha256 = "sha256-NwE8Z0vQnUyNVOeGXmFLwq29lkM8s6fuLnulmGu7wcE=";
     };
-    date = "2026-11-30";
+    date = "2026-12-04";
   };
   gh-tag = {
     pname = "gh-tag";
-    version = "b8112f96834e4a5bf866542a1fb2182938a29c0d";
+    version = "5f7c9213a3dbfef8dacd9d05093e405bd07c4974";
     src = fetchFromGitHub {
       owner = "givensuman";
       repo = "gh-tag";
-      rev = "b8112f96834e4a5bf866542a1fb2182938a29c0d";
+      rev = "5f7c9213a3dbfef8dacd9d05093e405bd07c4974";
       fetchSubmodules = false;
-      sha256 = "sha256-0hB8xL7zmX/wT5CSvY0ydd1YFbWVcKK1IijfTBNYQ6I=";
+      sha256 = "sha256-xUmloe1SeIOxwCrvzM4x6t6qZHr5nvvDF3/DaOvbFPA=";
     };
-    date = "2026-11-30";
+    date = "2026-12-04";
   };
 }
