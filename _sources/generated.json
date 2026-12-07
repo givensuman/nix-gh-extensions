@@ -1,0 +1,65 @@
+{
+    "gh-package": {
+        "cargoLock": null,
+        "date": "2026-11-30",
+        "extract": null,
+        "name": "gh-package",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "gh-package",
+            "rev": "04447b1f8304cdfc09528f9602bdb365a1aa52cc",
+            "sha256": "sha256-YaTcePjM03KghBy4CCeFIoJ9aPj9LBTb9nRACDKMq+Q=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "04447b1f8304cdfc09528f9602bdb365a1aa52cc"
+    },
+    "gh-readme": {
+        "cargoLock": null,
+        "date": "2026-11-30",
+        "extract": null,
+        "name": "gh-readme",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "gh-readme",
+            "rev": "44944f6d52adbe0c94b6c3d9d83332e06636a99f",
+            "sha256": "sha256-nCfTU/qsEphBqDCiT08ewQQrlwPuEToyShQbTIctfCQ=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "44944f6d52adbe0c94b6c3d9d83332e06636a99f"
+    },
+    "gh-tag": {
+        "cargoLock": null,
+        "date": "2026-11-30",
+        "extract": null,
+        "name": "gh-tag",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "givensuman",
+            "repo": "gh-tag",
+            "rev": "b8112f96834e4a5bf866542a1fb2182938a29c0d",
+            "sha256": "sha256-0hB8xL7zmX/wT5CSvY0ydd1YFbWVcKK1IijfTBNYQ6I=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "b8112f96834e4a5bf866542a1fb2182938a29c0d"
+    }
+}

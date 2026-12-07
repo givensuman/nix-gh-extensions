@@ -1,0 +1,11 @@
+[gh-package]
+src.git = "https://github.com/givensuman/gh-package"
+fetch.github = "givensuman/gh-package"
+
+[gh-readme]
+src.git = "https://github.com/givensuman/gh-readme"
+fetch.github = "givensuman/gh-readme"
+
+[gh-tag]
+src.git = "https://github.com/givensuman/gh-tag"
+fetch.github = "givensuman/gh-tag"
